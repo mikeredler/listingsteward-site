@@ -65,3 +65,21 @@ section{padding:72px 0}
 .sample .row b{color:var(--tx)}
 .sample .row{color:var(--mu)}
 @media(min-width:820px){.sf{grid-template-columns:1fr 1fr}.sf .full,.sf button,.sf .sf-msg,.sf .micro{grid-column:1/-1}}
+
+/* SEO update Nov 21 2026: visible breadcrumbs and in-body link cards */
+.crumbs{padding:16px 0 0;font-size:.88rem}
+.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--mu)}
+.crumbs li{display:flex;align-items:center;gap:8px}
+.crumbs li:not(:last-child):after{content:"/";color:#8D97AD;font-weight:400}
+.crumbs a{color:var(--mu);text-decoration:none}
+.crumbs a:hover{color:var(--tx)}
+.crumbs [aria-current="page"]{color:var(--tx)}
+main:has(.crumbs) > section.hero{padding-top:40px}
+.linkcards .plan h3 a{color:var(--tx);text-decoration:none}
+.linkcards .plan h3 a:hover{color:var(--cy)}
+.linkcards .plan p{color:var(--mu);margin:.4em 0 0}
+.linkcards{margin-top:8px}
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:16px}
+.checklist li{background:var(--s1);border:1px solid var(--line);border-radius:18px;padding:22px 24px}
+.checklist h3{margin:0 0 .4em}
+.checklist p{color:var(--mu);margin:0}
