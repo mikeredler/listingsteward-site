@@ -25,3 +25,63 @@
     });
   });
 })();
+/* Playbook events. Same beacon as sample-request: POST /ls/hit, event name in p, page in src and in the body. v=playbook_v1. sample-request above is unchanged. */
+(function(){
+  var BASE="https://srv1514683.hstgr.cloud/ls/hit";
+  function send(name, fields){
+    try{
+      var q=new URLSearchParams(location.search);
+      var tq=q.has("test")?"&test=1":"";
+      var extra="";
+      q.forEach(function(v,k){if(/^utm_/.test(k))extra+="&"+encodeURIComponent(k)+"="+encodeURIComponent(v)});
+      var body=new URLSearchParams();
+      body.set("page", location.pathname);
+      var data=fields||{};
+      Object.keys(data).forEach(function(k){
+        if(data[k]!==undefined && data[k]!==null && data[k]!=="") body.set(k, String(data[k]));
+      });
+      var url=BASE+"?p="+encodeURIComponent(name)+"&v=playbook_v1"+tq+"&src="+encodeURIComponent(location.pathname)+extra;
+      if(body.has("offer")) url+="&offer="+encodeURIComponent(body.get("offer"));
+      if(body.has("price")) url+="&price="+encodeURIComponent(body.get("price"));
+      if(body.has("score")) url+="&score="+encodeURIComponent(body.get("score"));
+      fetch(url,{method:"POST",body:body,mode:"cors",keepalive:true}).catch(function(){});
+    }catch(e){}
+  }
+  function offerOf(el){
+    var marked=el.closest("[data-offer]");
+    if(marked){
+      var o=marked.getAttribute("data-offer");
+      if(o==="cleanup"||o==="monthly") return o;
+    }
+    var text=(el.textContent||"").replace(/\s+/g," ");
+    var has149=/\$149\b/.test(text);
+    var has199=/\$199\b/.test(text);
+    if(has149 && !has199) return "cleanup";
+    if(has199 && !has149) return "monthly";
+    return "";
+  }
+  document.addEventListener("click",function(e){
+    var el=e.target && e.target.closest ? e.target.closest("a,button") : null;
+    if(!el) return;
+    var offer=offerOf(el);
+    if(!offer) return;
+    send("offer_click",{offer:offer,price:offer==="cleanup"?"149":"199"});
+  },true);
+  var gf=document.getElementById("gf");
+  if(gf){
+    var started=false;
+    gf.addEventListener("change",function(e){
+      if(started) return;
+      var t=e.target;
+      if(!t || t.tagName!=="INPUT") return;
+      started=true;
+      send("grader_start",{});
+    });
+    gf.addEventListener("submit",function(){
+      setTimeout(function(){
+        var sc=document.getElementById("sc");
+        send("grader_complete",{score:sc?String(sc.textContent||"").trim():""});
+      },0);
+    });
+  }
+})();
