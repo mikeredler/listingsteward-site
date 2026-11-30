@@ -75,6 +75,19 @@ section{padding:72px 0}
 .crumbs a:hover{color:var(--tx)}
 .crumbs [aria-current="page"]{color:var(--tx)}
 main:has(.crumbs) > section.hero{padding-top:40px}
+main:has(.crumbs) > section.hero.fold{padding:24px 0 36px}
+.hero.fold h1{font-size:clamp(1.7rem,3.2vw,2.55rem);margin:.12em 0 .2em}
+.hero.fold .lede{max-width:46em;font-size:1.02rem;line-height:1.45}
+.hero.fold .grid2{margin-top:12px}
+.hero.fold .plan{padding:16px 18px 14px}
+.hero.fold .amt{font-size:2.15rem;margin:.05em 0}
+.hero.fold .plan ul{margin:8px 0 0}
+.hero.fold .plan li{padding:3px 0 3px 28px}
+.hero.fold .plan li:before{top:3px;width:18px;height:18px;line-height:18px}
+.hero.fold .plan .ctas{margin:8px 0 0}
+.hero.fold .plan .ctas .btn{padding:11px 16px}
+.hero.fold .plan .note{margin-top:8px}
+@media(min-width:820px){main:has(.crumbs) > section.hero.fold{padding:28px 0 44px}}
 .linkcards .plan h3 a{color:var(--tx);text-decoration:none}
 .linkcards .plan h3 a:hover{color:var(--cy)}
 .linkcards .plan p{color:var(--mu);margin:.4em 0 0}
