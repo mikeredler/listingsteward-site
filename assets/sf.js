@@ -25,7 +25,9 @@
     });
   });
 })();
-/* Playbook events. Same beacon as sample-request: POST /ls/hit, event name in p, page in src and in the body. v=playbook_v1. sample-request above is unchanged. */
+/* Playbook events. Same beacon as sample-request: POST /ls/hit, event name in p, page in src and in the body. v=playbook_v1. sample-request above is unchanged.
+   grader_box_click: src is this page path; utm_* on the button are included (they override any utm already on this page URL).
+   grader_start and grader_complete: pass through src and utm_* from the page URL so a start can be attributed to the page that linked here. */
 (function(){
   var BASE="https://srv1514683.hstgr.cloud/ls/hit";
   function send(name, fields){
@@ -33,14 +35,32 @@
       var q=new URLSearchParams(location.search);
       var tq=q.has("test")?"&test=1":"";
       var extra="";
-      q.forEach(function(v,k){if(/^utm_/.test(k))extra+="&"+encodeURIComponent(k)+"="+encodeURIComponent(v)});
+      var seen={};
+      q.forEach(function(v,k){
+        if(/^utm_/.test(k) && v){
+          extra+="&"+encodeURIComponent(k)+"="+encodeURIComponent(v);
+          seen[k]=true;
+        }
+      });
       var body=new URLSearchParams();
       body.set("page", location.pathname);
       var data=fields||{};
       Object.keys(data).forEach(function(k){
-        if(data[k]!==undefined && data[k]!==null && data[k]!=="") body.set(k, String(data[k]));
+        if(data[k]===undefined || data[k]===null || data[k]==="") return;
+        body.set(k, String(data[k]));
+        if(!/^utm_/.test(k)) return;
+        var bit="&"+encodeURIComponent(k)+"="+encodeURIComponent(String(data[k]));
+        if(seen[k]) extra=extra.replace(new RegExp("&"+encodeURIComponent(k)+"=[^&]*"), bit);
+        else extra+=bit;
+        seen[k]=true;
       });
-      var url=BASE+"?p="+encodeURIComponent(name)+"&v=playbook_v1"+tq+"&src="+encodeURIComponent(location.pathname)+extra;
+      var src=location.pathname;
+      if((name==="grader_start"||name==="grader_complete") && q.get("src")){
+        src=q.get("src");
+        body.set("src", src);
+        q.forEach(function(v,k){if(/^utm_/.test(k) && v) body.set(k, v)});
+      }
+      var url=BASE+"?p="+encodeURIComponent(name)+"&v=playbook_v1"+tq+"&src="+encodeURIComponent(src)+extra;
       if(body.has("offer")) url+="&offer="+encodeURIComponent(body.get("offer"));
       if(body.has("price")) url+="&price="+encodeURIComponent(body.get("price"));
       if(body.has("score")) url+="&score="+encodeURIComponent(body.get("score"));
@@ -63,6 +83,14 @@
   document.addEventListener("click",function(e){
     var el=e.target && e.target.closest ? e.target.closest("a,button") : null;
     if(!el) return;
+    if(el.hasAttribute && el.hasAttribute("data-grader-box")){
+      var fields={};
+      try{
+        var u=new URL(el.getAttribute("href")||"", location.origin);
+        u.searchParams.forEach(function(v,k){if(/^utm_/.test(k) && v) fields[k]=v});
+      }catch(err){}
+      send("grader_box_click", fields);
+    }
     var offer=offerOf(el);
     if(!offer) return;
     send("offer_click",{offer:offer,price:offer==="cleanup"?"149":"199"});
