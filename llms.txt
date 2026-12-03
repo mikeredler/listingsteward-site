@@ -1,33 +1,35 @@
-ListingSteward
+# ListingSteward
 
-Google Business Profile management for local service businesses. ListingSteward keeps Google Business Profiles accurate for plumbers, HVAC companies, roofers, electricians, and similar local trades, including in Massachusetts. The work is remote. You stay the owner of the profile. There is no contract.
+Google Business Profile management for local service businesses, with a Massachusetts base. The work is remote. You stay the owner of the profile. There is no long-term contract.
 
-Services and public prices
-- Profile Cleanup & Review: $149 one-time. Categories, services, hours, and description fixed, review replies, posts, and a before/after report in 5 business days.
-- Monthly Management: $199 per month per location. A new post every week, every review answered within 24 hours, hours kept current, and a monthly report. Cancel anytime.
-Upgrade within 30 days of a Cleanup and the $149 is credited to the first month.
+## Prices
 
-Q&A
-City and trade pages include a visible Q&A on getting Google reviews, how often to post, service area, and the map pack for that city or trade (Boston, Worcester, the North Shore, plumbers, HVAC companies, roofers, and electricians). Each answer points to the free 12-question, about 2-minute self-check.
+- [Profile Cleanup & Review](https://listingsteward.com/google-business-profile-cleanup/): $149 one-time. Categories, services, hours, and description fixed, photos and the website link included, up to 25 unanswered reviews replied to, 5 FAQs and 2 posts, and a before/after report in 5 business days.
+- [Monthly Management](https://listingsteward.com/#pricing): $199 per month per location. A new post every week, every review answered within 24 hours, hours and holidays kept current, and a monthly report of calls, directions, and website clicks. Cancel anytime.
+- Upgrade within 30 days of a Cleanup and the $149 is credited to the first month. Monthly Management renews each month until you cancel by email. See [what it costs](https://listingsteward.com/google-business-profile-management-cost/).
 
-Key pages
-- https://listingsteward.com/
-- https://listingsteward.com/grader/ — 12-question ~2-minute self-check
-- https://listingsteward.com/google-business-profile-checklist/
-- https://listingsteward.com/google-business-profile-cleanup/
-- https://listingsteward.com/google-business-profile-management-boston/
-- https://listingsteward.com/google-business-profile-management-worcester/
-- https://listingsteward.com/google-business-profile-management-north-shore/
-- https://listingsteward.com/google-business-profile-management-plumbers/
-- https://listingsteward.com/google-business-profile-management-hvac/
-- https://listingsteward.com/google-business-profile-management-roofers/
-- https://listingsteward.com/google-business-profile-management-electricians/
-- https://listingsteward.com/google-business-profile-suspended/
-- https://listingsteward.com/partners/
-- https://listingsteward.com/privacy/
-- https://listingsteward.com/terms/
+## Pages
 
-Contact
-listingsteward.com/contact
+- [Home](https://listingsteward.com/): Google Business Profile management for Massachusetts plumbers, HVAC companies, roofers, and electricians, starting with a free sample fix.
+- [Management cost](https://listingsteward.com/google-business-profile-management-cost/): What cleanup and monthly management cost for a contractor, what is included, and the commitment.
+- [Free grader](https://listingsteward.com/grader/): A 12-question, about 2-minute self-check of a Google Business Profile. No signup.
+- [Checklist](https://listingsteward.com/google-business-profile-checklist/): A free Google Business Profile checklist for Massachusetts trades.
+- [Profile cleanup](https://listingsteward.com/google-business-profile-cleanup/): The $149 Profile Cleanup and Review, finished within 5 business days of Manager access.
+- [Boston](https://listingsteward.com/google-business-profile-management-boston/): Google Business Profile management for Boston-area trades. Remote, no contract, no setup fee.
+- [Worcester](https://listingsteward.com/google-business-profile-management-worcester/): Google Business Profile management for Worcester and Central Massachusetts. Maps listing help, not Google Ads.
+- [North Shore](https://listingsteward.com/google-business-profile-management-north-shore/): Google Business Profile care from Lynn to Newburyport. Remote, no contract, no site visit.
+- [Plumbers](https://listingsteward.com/google-business-profile-management-plumbers/): Google Business Profile management for Massachusetts plumbers, including emergency hours and review replies.
+- [HVAC](https://listingsteward.com/google-business-profile-management-hvac/): Google Business Profile management for Massachusetts HVAC companies, including seasonal posts and review replies.
+- [Roofers](https://listingsteward.com/google-business-profile-management-roofers/): Google Business Profile management for Massachusetts roofers, including project photos and review replies.
+- [Electricians](https://listingsteward.com/google-business-profile-management-electricians/): Google Business Profile management for Massachusetts electricians, including service area and review replies.
+- [Suspended profile](https://listingsteward.com/google-business-profile-suspended/): Stop editing, do not open a second profile, gather proof, and submit Google's reinstatement request. ListingSteward prepares that appeal for a flat $149.
+- [Partners](https://listingsteward.com/partners/): Referral partners earn 20% of the monthly fee for 12 months.
+- [Contact](https://listingsteward.com/contact/): Email lorenzo@listingsteward.com. ListingSteward replies within 1 business day.
+- [Privacy](https://listingsteward.com/privacy/): How ListingSteward collects, uses, and protects information.
+- [Terms](https://listingsteward.com/terms/): Prices, month-to-month renewal, and cancellation for cleanup and monthly management.
+- [Full text for answer engines](https://listingsteward.com/llms-full.txt): Plain-text copy of the main public pages.
+
+## Contact
+
 Email: lorenzo@listingsteward.com
 ListingSteward, c/o Mike Redler, 867 Boylston Street, 5th Floor #1586, Boston, MA 02116
