@@ -27,7 +27,7 @@
 })();
 /* Playbook events. Same beacon as sample-request: POST /ls/hit, event name in p, page in src and in the body. v=playbook_v1. sample-request above is unchanged.
    grader_box_click: src is this page path; utm_* on the button are included (they override any utm already on this page URL).
-   grader_start and grader_complete: pass through src and utm_* from the page URL so a start can be attributed to the page that linked here. */
+   grader_start fires once on the first answer. grader_complete listens for grader:scored, dispatched after the score text is written, and sends score plus answered (0-12). Both pass through src and utm_* from the page URL so a start can be attributed to the page that linked here. */
 (function(){
   var BASE="https://srv1514683.hstgr.cloud/ls/hit";
   function send(name, fields){
@@ -64,6 +64,7 @@
       if(body.has("offer")) url+="&offer="+encodeURIComponent(body.get("offer"));
       if(body.has("price")) url+="&price="+encodeURIComponent(body.get("price"));
       if(body.has("score")) url+="&score="+encodeURIComponent(body.get("score"));
+      if(body.has("answered")) url+="&answered="+encodeURIComponent(body.get("answered"));
       fetch(url,{method:"POST",body:body,mode:"cors",keepalive:true}).catch(function(){});
     }catch(e){}
   }
@@ -105,11 +106,13 @@
       started=true;
       send("grader_start",{});
     });
-    gf.addEventListener("submit",function(){
-      setTimeout(function(){
-        var sc=document.getElementById("sc");
-        send("grader_complete",{score:sc?String(sc.textContent||"").trim():""});
-      },0);
+    gf.addEventListener("grader:scored",function(e){
+      var res=document.getElementById("res");
+      if(!res||res.hidden) return;
+      var sc=document.getElementById("sc");
+      var score=sc?String(sc.textContent||"").trim():"";
+      var answered=e.detail&&e.detail.answered!=null?String(e.detail.answered):String(gf.querySelectorAll("input[type=radio]:checked").length);
+      send("grader_complete",{score:score,answered:answered});
     });
   }
 })();
