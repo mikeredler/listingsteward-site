@@ -38,6 +38,12 @@ Google Business Profile management for local service businesses, with a Massachu
 - [Terms](https://listingsteward.com/terms/): Prices, month-to-month renewal, and cancellation for cleanup and monthly management.
 - [Full text for answer engines](https://listingsteward.com/llms-full.txt): Plain-text copy of the main public pages.
 
+- [GBP management for siding companies (MA)](https://listingsteward.com/google-business-profile-management-siding-contractors/): Primary/secondary categories, project photos, service areas, and review replies for Massachusetts siding contractors.
+- [GBP management for general contractors (MA)](https://listingsteward.com/google-business-profile-management-general-contractors/): Categories, remodeling project photos, service areas, and review replies for Massachusetts general contractors.
+- [GBP management for landscapers (MA)](https://listingsteward.com/google-business-profile-management-landscapers/): Seasonal categories, lawn/hardscape photos, and winter hours for Massachusetts landscapers.
+- [How contractors get more Google reviews](https://listingsteward.com/how-to-get-more-google-reviews-contractors/): 5 steps, copy-ready example texts, and Google policy rules for trades.
+- [Best GBP categories for contractors](https://listingsteward.com/google-business-profile-categories-for-contractors/): Primary and secondary Google Business Profile categories across 7 trades.
+
 ## Contact
 
 Email: lorenzo@listingsteward.com
