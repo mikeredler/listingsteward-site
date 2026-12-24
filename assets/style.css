@@ -104,6 +104,7 @@ main:has(.crumbs) > section.hero.fold{padding:24px 0 36px}
 .lede.answer{color:var(--tx);font-size:1.12rem;line-height:1.5;max-width:42em}
 .hero.fold .lede.answer{font-size:1.08rem;max-width:46em}
 .updated{color:var(--mu);font-size:.9rem;margin:0 0 14px}
+.byline{color:var(--mu);font-size:.92rem;margin:.35em 0 14px}
 .cost-wrap{overflow-x:auto;margin-top:8px}
 .cost-table{width:100%;border-collapse:collapse;min-width:640px}
 .cost-table caption{caption-side:top;text-align:left;font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;font-size:1.2rem;margin:0 0 10px}
