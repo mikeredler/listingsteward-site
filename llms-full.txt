@@ -1155,7 +1155,7 @@ Google Business Profile guides for Massachusetts contractors
 Plain-English answers to the questions contractors ask about their Google listing: why a profile is suspended, why it is not in Maps, how to get and answer reviews, which address Google accepts, and what management costs. Each guide ends with a free 2-minute self-check.
 A 12-question, about 2-minute self-check of your business's Google profile. Free, no signup.
 Start the free self-check
-By ListingSteward / Mike Redler · Updated December 23, 2026
+By ListingSteward / Mike Redler · Updated December 24, 2026
 All guides
 Why is my Google Business Profile suspended?
 Common causes, the evidence Google wants, and one clean reinstatement appeal. Read the guide
@@ -1163,6 +1163,8 @@ Why is my Google Business Profile not showing up in Maps?
 Eight causes with a fix for each, and what to do when you show up for your name but not for near me searches. Read the guide
 How do you respond to Google reviews?
 A four-part reply and five labeled examples, from 5-star to unfair. Read the guide
+How do contractors respond to bad Google reviews?
+Three copy-paste replies for a pricing complaint, a scheduling delay, and a fake or wrong-business review, plus a 24-hour checklist. Read the guide
 How do you remove a fake or unfair Google review?
 What you can flag, what stays, and what to reply. Read the guide
 How do plumbers get more Google reviews?
@@ -1171,8 +1173,8 @@ How do HVAC companies get more Google reviews?
 Ask after tune-ups and installs, with a sample text. Read the guide
 How do electricians get more Google reviews?
 The right moments to ask after panel, lighting and EV charger jobs. Read the guide
-Can I use a PO Box or virtual address?
-What Google My Business accepts and what to do if you work from a truck or home. Read the guide
+Can you use a PO Box or virtual office for Google Business Profile?
+2026 rules: no PO Box or unstaffed virtual office as the listing location. Contractors who travel to customers set up a service-area business. Read the guide
 How do I hide my address as a service-area business?
 Steps to hide the address and list the areas you serve. Read the guide
 How much does Google Business Profile management cost?
@@ -1204,6 +1206,7 @@ Google Business Profile management for general contractors (MA) — Remodeling c
 Google Business Profile management for landscapers in Massachusetts — Seasonal categories, lawn/hardscape photos, and winter hours.
 Google Business Profile management for Berkshire County — Pittsfield, North Adams, Great Barrington, Lenox, and Lee contractors.
 How to respond to negative Google reviews (4 contractor templates) — Copy-paste replies for bad and fake reviews.
+How to respond to bad Google reviews for contractors (3 templates) — Pricing, scheduling-delay, and fake or wrong-business replies, plus a 24-hour checklist.
 Google Business Profile management for remodeling contractors and home builders — Categories, project photos, service areas, and review replies.
 Concrete contractor Google Business Profile management — Concrete contractor category, driveway and patio photos, service areas, and review replies.
 Tree service Google Business Profile management — Storm-work categories, before-and-after job photos, review replies, and service-area setup.
@@ -1538,15 +1541,15 @@ Find out what's missing in about 2 minutes.Start the free self-check
 
 ## https://listingsteward.com/can-i-use-a-virtual-address-for-google-business-profile/
 
-Virtual Office or Mailbox Address on Google Business Profile?
+Can You Use a PO Box or Virtual Office for Google Business Profile? (2026 Rules)
 Home
 Guides
 Virtual or mailbox address
-Address rules · Google Business Profile
-Can you use a virtual office or mailbox address on Google Business Profile?
-Generally no. Google's guidelines do not accept P.O. boxes or mailboxes at a remote location as a business address, and an office has to be staffed during your stated hours to qualify. If you travel to customers, set up a service-area business and hide the address instead of entering a mailbox.
+Address rules · Google Business Profile · 2026
+Can you use a PO Box or virtual office for Google Business Profile?
+No. You cannot use a PO Box or an unstaffed virtual office as your Google Business Profile location. If you are a contractor who travels to customers, set up a Service Area Business (SAB), hide the address, and list the towns you actually serve.
 A 12-question, about 2-minute self-check of your business's Google profile. Free, no signup.Start the free self-check
-Updated Dec 2026
+Updated Dec 24, 2026
 What counts and what does not
 Address types and Business Profile eligibility
 Address type Usually accepted? Notes
@@ -1946,4 +1949,116 @@ Listing Steward
 ListingSteward, c/o Mike Redler, 867 Boylston Street, 5th Floor #1586, Boston, MA 02116
 lorenzo@listingsteward.com
 For plumbers For HVAC companies For roofers For electricians Free listing grader Free listing checklist $149 profile cleanup Boston, MA Worcester, MA North Shore, MA Suspended profile help Referral partners Privacy Terms Contact
+ListingSteward is an independent service, not affiliated with or endorsed by Google LLC. Google Business Profile is a trademark of Google LLC. Industry statistics are cited to their original sources.
+
+## https://listingsteward.com/google-business-profile-categories-for-contractors/
+
+Google Business Profile for Contractors: Categories & Setup
+Skip to content
+Listing Steward
+How it works Pricing Free grader Partners Free sample fix
+Home
+Guides
+GBP categories for contractors
+Google Business Profile · Categories and setup
+Google Business Profile for Contractors: categories and setup
+Google Business Profile for contractors starts with category setup. Pick one specific primary category for the work that brings in most of your revenue, then add 2 to 5 secondary categories only for services you actually perform and want calls for.
+Run our free 12-question, about 2-minute self-check on your Google Business Profile. No signup required. Start the free self-check
+Updated Dec 24, 2026
+Primary and secondary categories by trade
+Only add secondary categories for services you actually sell and want calls for. Adding unrelated categories dilutes relevance and brings wrong-fit calls.
+Plumbing: Primary: Plumber. Secondary: Drainage service, Water softening equipment supplier, Heating contractor (if you service boilers/hydronics).
+HVAC: Primary: HVAC contractor. Secondary: Air conditioning contractor, Air conditioning repair service, Furnace repair service, Heating contractor.
+Electrical: Primary: Electrician. Secondary: Electrical installation service, Lighting contractor, Electric vehicle charging station contractor (if you install EV chargers).
+Roofing: Primary: Roofing contractor. Secondary: Gutter cleaning service, Siding contractor, Skylight contractor.
+Siding & Exterior: Primary: Siding contractor. Secondary: Roofing contractor, Window installation service, Gutter service.
+General Contracting: Primary: General contractor. Secondary: Kitchen remodeler, Bathroom remodeler, Deck builder, Custom home builder.
+Landscaping: Primary: Landscaper (or Lawn care service). Secondary: Landscape designer, Paving contractor, Snow removal service.
+3 category mistakes to avoid
+Picking "Contractor" as your primary category: It is far too broad. A plumber listed as "Contractor" loses out to competitors listed specifically as "Plumber."
+Stuffing keywords into your business name instead: Never change Example Plumbing Co. to "Example Plumbing Co. Best 24/7 Emergency Boston Drain Repair." That violates Google's naming rules and risks suspension. Put your specialties in categories and services instead.
+Adding every possible category: Stick to services that make up real revenue so Google understands clearly what your business does best.
+Common questions
+How many Google Business Profile categories should a contractor use?
+Use 1 specific primary category and typically 2 to 5 accurate secondary categories that match your real core services.
+Does changing my Google Business Profile category trigger re-verification?
+Sometimes changing your primary category can prompt Google to ask for re-verification, especially on newer profiles. Make sure your website, signage, and business documents match before editing.
+Can I create a custom category on Google Business Profile?
+No. You must choose from Google's built-in category list. For niche services not in the category list, add them under the Services section of your profile.
+Next steps and related guides
+Not sure what your profile is missing right now? Take the free 12-question ~2-minute self-check, or see our $149 one-time cleanup and $199/mo ongoing management options.
+Google Business Profile not showing up in Maps? 8 fixes
+Free Google Business Profile checklist for contractors
+GBP management for siding companies
+GBP management for general contractors
+GBP management for landscapers
+GBP management for tree services and arborists
+GBP management for painting contractors
+Listing Steward
+ListingSteward, c/o Mike Redler, 867 Boylston Street, 5th Floor #1586, Boston, MA 02116
+lorenzo@listingsteward.com
+For plumbers For HVAC companies For roofers For electricians Free listing grader Free listing checklist $149 profile cleanup What management costs Boston, MA Worcester, MA North Shore, MA Suspended profile help Google profile guides Referral partners Privacy Terms Contact
+ListingSteward is an independent service, not affiliated with or endorsed by Google LLC. Google Business Profile is a trademark of Google LLC. Industry statistics are cited to their original sources.
+
+## https://listingsteward.com/how-to-respond-to-bad-google-reviews-contractors/
+
+How to Respond to Bad Google Reviews for Contractors (3 Templates)
+Skip to content
+Listing Steward How it works Pricing Free grader Partners Free sample fix
+Home
+Guides
+Bad Google reviews for contractors
+Google reviews · Contractors · December 2026
+How to respond to bad Google reviews for contractors
+Reply to a bad Google review within 24 hours, in public, in a short calm note that thanks the customer, names the job if you know it, states one fact, and invites them to email you. Use a different reply for a pricing complaint, a scheduling delay, or a fake or wrong-business review. Do not argue, share private job details, or offer money to change the stars.
+By ListingSteward / Mike Redler · Updated December 24, 2026
+3 copy-paste contractor reply templates
+Swap in your company name, the customer's first name, and the real job. The examples use Example Plumbing Co. They are not real customers or real reviews.
+Template 1 — Pricing complaint
+Hi [First Name], thank you for writing. We are sorry the final price felt higher than you expected for the [job, for example the water heater install]. The quote covered [one true scope item, such as the unit and the haul-away]. Please email the job date to the owner at Example Plumbing Co. if you want to walk through the invoice. — Example Plumbing Co.
+Template 2 — Scheduling delay
+Hi [First Name], thanks for the feedback. We are sorry the crew arrived later than the window we gave you for the [job]. That wait is not the experience we want. Email us the job date and we will follow up. — Example Plumbing Co.
+Template 3 — Fake or wrong-business review
+We cannot find a job under this name at Example Plumbing Co., and this review appears to describe a different company. If we missed a real visit, please email the date and the town. If this is not about our business, we will flag it with Google. — Example Plumbing Co.
+24-hour response checklist
+01 Match the review to a job. Check the name, the town, and the rough date in your records before you write. A real customer and a stranger need different replies.
+02 Pick the matching template. Use the pricing reply, the delay reply, or the fake or wrong-business reply. Change the name and the job so it does not look copied.
+03 Keep private details out. Leave street addresses, invoice totals, and family details off the public reply. The next homeowner can read every word.
+04 Post within 24 hours. Reply under the business name the same day when you can, and within 24 hours at the latest. A blank 1-star leaves the complaint as the last word.
+05 Flag only policy-breaking reviews. Flag spam, a competitor, someone who never hired you, or a review about a different company. An honest complaint from a real customer usually stays.
+06 Move the fix to email. Invite the customer to email the owner. Do not offer a discount, gift, or refund in the public reply in exchange for changing the stars.
+07 Confirm the reply is live. Open the public listing the next day and confirm your reply shows under the review. If it is missing, post it again from the owner or manager account.
+What never to put in the public reply
+A fight: Sarcasm, blame, and a point-by-point argument. Future customers judge your tone.
+Private job details: Street addresses, prices, and anything about a customer's home. The reply is public.
+A payoff: Do not offer money or a gift to change or delete the review. That breaks Google's review policy.
+The same paragraph on every review: Change the name and the job. A copied reply looks unread.
+Want the replies handled, or a free check of the listing?
+Take the free 12-question, about 2-minute self-check. No signup. Or choose the $149 one-time Cleanup or $199/month management if you want the review replies handled.
+Start the free self-check
+The $149 one-time Cleanup includes replies to up to 25 unanswered reviews. $199/month management replies to every new review within 24 hours. We never write or buy reviews. No one can guarantee a Google Maps position, and results vary.
+Questions, answered
+How fast should a contractor reply to a bad Google review?
+Within 24 hours. A same-day reply is better. The next homeowner reads the complaint and your answer together.
+Should I argue a pricing complaint in the public reply?
+No. Thank the customer, name the job, state one calm fact if you need to, and invite them to email the owner. Keep invoice details off the public reply.
+What if the review is fake or about a different company?
+Reply in public, say you cannot find the job, invite a real customer to email the date and town, and flag the review with Google if it breaks the rules. Only the reviewer or Google can remove a review.
+Can I offer a refund in the public reply to get the stars changed?
+No. Do not offer money, a discount, or a gift in exchange for changing or deleting a review. Handle any make-good in private email.
+Do review replies guarantee a better Maps position?
+No. No one can guarantee a Google Maps position, and results vary. Replies show the next customer that you noticed the complaint.
+Where should I go next?
+How to respond to Google reviews (good and bad)
+How to respond to negative Google reviews (4 contractor templates)
+How to remove a fake or unfair Google review
+How contractors get more Google reviews
+All Google profile guides
+See what the listing is missing in about 2 minutes.
+Take the 12-question ~2-minute self-check. No signup.
+Start the free self-check
+Listing Steward
+ListingSteward, c/o Mike Redler, 867 Boylston Street, 5th Floor #1586, Boston, MA 02116
+lorenzo@listingsteward.com
+For plumbers For HVAC companies For roofers For electricians Free listing grader Free listing checklist $149 profile cleanup What management costs Boston, MA Worcester, MA North Shore, MA Suspended profile help Google profile guides Referral partners Privacy Terms Contact
 ListingSteward is an independent service, not affiliated with or endorsed by Google LLC. Google Business Profile is a trademark of Google LLC. Industry statistics are cited to their original sources.
