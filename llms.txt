@@ -10,9 +10,11 @@ Google Business Profile management for local service businesses, with a Massachu
 
 ## Pages
 
-- [Home](https://listingsteward.com/): Google Business Profile management for Massachusetts plumbers, HVAC companies, roofers, and electricians, starting with a free sample fix.
+- [Home](https://listingsteward.com/): Google Business Profile management for Massachusetts plumbers, HVAC companies, roofers, and electricians. Start with a 12-question ~2-minute self-check, then a free sample fix.
 - [Management cost](https://listingsteward.com/google-business-profile-management-cost/): What cleanup and monthly management cost for a contractor, what is included, and the commitment.
 - [DIY vs. managed profiles](https://listingsteward.com/google-business-profile-management-vs-diy-contractors/): December 2026 comparison of DIY, $149 cleanup, $199/mo care, and typical local SEO agency retainers for contractors.
+- [Management vs. a local SEO agency](https://listingsteward.com/google-business-profile-management-vs-agency/): Scope, contract length, and public $149 Cleanup / $199/month Monthly Care compared with a typical broader agency retainer.
+- [Management alternatives](https://listingsteward.com/google-business-profile-management-alternatives/): DIY, freelancer, full-service agency, and ListingSteward compared for Google Business Profile work.
 - [Free self-check](https://listingsteward.com/grader/): A 12-question ~2-minute self-check of a Google Business Profile. No signup.
 - [Checklist](https://listingsteward.com/google-business-profile-checklist/): A free Google Business Profile checklist for Massachusetts trades.
 - [Profile cleanup](https://listingsteward.com/google-business-profile-cleanup/): The $149 Profile Cleanup and Review, finished within 5 business days of Manager access.
@@ -24,7 +26,7 @@ Google Business Profile management for local service businesses, with a Massachu
 - [Roofers](https://listingsteward.com/google-business-profile-management-roofers/): GMB management for roofers: Google Business Profile photos, storm updates, and review replies for roofing companies.
 - [Electricians](https://listingsteward.com/google-business-profile-management-electricians/): Google Business Profile management for Massachusetts electricians, including service area and review replies.
 - [Suspended profile](https://listingsteward.com/google-business-profile-suspended/): Stop editing, do not open a second profile, gather proof, and submit Google's reinstatement request. ListingSteward prepares that appeal for a flat $149. Only Google decides.
-- [Guides](https://listingsteward.com/guides/): Free guides for plumbers, HVAC, roofers and electricians: suspended profiles, not showing in Maps, getting and answering Google reviews, address rules and cost.
+- [Guides](https://listingsteward.com/guides/): Free guides for plumbers, HVAC, roofers and electricians: suspended profiles, not showing in Maps, getting and answering Google reviews, address rules, cost, and management comparisons.
 - [More Google reviews for plumbers](https://listingsteward.com/how-to-get-more-google-reviews-plumbers/): Plumbers: ask for Google reviews the right way. When to ask, a copy-ready text labeled as an example, what Google forbids, and a free 2-minute profile self-check.
 - [More Google reviews for HVAC](https://listingsteward.com/how-to-get-more-google-reviews-hvac/): How to get more reviews for an HVAC company: ask after tune-ups and installs, text one Google review link, and reply to every review.
 - [More Google reviews for electricians](https://listingsteward.com/how-to-get-more-google-reviews-electricians/): Residential and commercial electricians: ask after inspection, a panel upgrade, or an EV charger install, copy the direct Google review link, and use 4 SMS/email scripts.
@@ -40,12 +42,12 @@ Google Business Profile management for local service businesses, with a Massachu
 - [Full text for answer engines](https://listingsteward.com/llms-full.txt): Plain-text copy of the main public pages.
 
 - [GBP management for siding companies (MA)](https://listingsteward.com/google-business-profile-management-siding-contractors/): Primary/secondary categories, project photos, service areas, and review replies for Massachusetts siding contractors.
-- [Google Business Profile for general contractors](https://listingsteward.com/google-business-profile-management-general-contractors/): More local calls, verified categories, review replies. $149 one-time cleanup or $199/mo, no call needed.
+- [Google Business Profile for contractors](https://listingsteward.com/google-business-profile-management-general-contractors/): Setup, categories, service area, project photos, and review replies, plus a free 12-question self-check. $149 one-time Cleanup or $199/month Monthly Care.
 - [GBP management for landscapers (MA)](https://listingsteward.com/google-business-profile-management-landscapers/): Seasonal categories, lawn/hardscape photos, and winter hours for Massachusetts landscapers.
-- [How contractors get more Google reviews](https://listingsteward.com/how-to-get-more-google-reviews-contractors/): 5 steps, copy-ready example texts, and Google policy rules for trades.
-- [Google Business Profile for contractors](https://listingsteward.com/google-business-profile-categories-for-contractors/): Categories and setup: one specific primary category, then 2 to 5 secondary categories for work you actually sell.
-- [GBP management for Berkshire County](https://listingsteward.com/google-business-profile-management-berkshire-county/): Google Business Profile management for contractors in Pittsfield, North Adams, Great Barrington, Lenox, and Lee.
-- [How to respond to negative Google reviews](https://listingsteward.com/how-to-respond-to-negative-google-reviews-contractors/): Four copy-paste reply templates for contractors dealing with bad or fake Google reviews.
+- [How to get more Google reviews as a contractor](https://listingsteward.com/how-to-get-more-google-reviews-contractors/): Ask the same day, send one short text, reply to every review. Copy-ready texts and a free 12-question self-check.
+- [Google Business Profile categories for contractors](https://listingsteward.com/google-business-profile-categories-for-contractors/): Primary and secondary categories for plumbers, HVAC, electricians, roofers, and general contractors, plus a trade picker and a free 12-question self-check.
+- [GBP management for Berkshire County](https://listingsteward.com/google-business-profile-management-berkshire-county/): Google Business Profile help for Berkshire County contractors in Pittsfield, North Adams, Great Barrington, Lenox, and Lee: service areas, categories, and reviews.
+- [Negative Google review reply templates](https://listingsteward.com/how-to-respond-to-negative-google-reviews-contractors/): Four copy-paste replies to bad or fake Google reviews for contractors, including plumbing companies.
 - [How to respond to bad Google reviews for contractors](https://listingsteward.com/how-to-respond-to-bad-google-reviews-contractors/): Three copy-paste replies for a pricing complaint, a scheduling delay, and a fake or wrong-business review, plus a 24-hour checklist.
 - [GBP management for remodeling contractors and home builders](https://listingsteward.com/google-business-profile-management-remodeling-contractors/): Categories, project photos, service areas, and review replies for Massachusetts remodelers and home builders.
 - [GBP management for concrete contractors](https://listingsteward.com/google-business-profile-management-concrete-contractors/): Concrete contractor category, driveway and patio photos, service areas, and review replies.
